@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="SelfIcon.ico">
+    <title>Coloring App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="options">
+        <label for="shapes">FIGURES</label>
+        <select name="shapes" id="shapes">
+            <option value="choose-one" disabled>--Choose one--</option>
+            <option value="circle">Circle</option>
+            <option value="rectangle">Rectangle</option>
+            <option value="square">Square</option>
+            <option value="ellipse">Ellipse</option>
+        </select>
+
+        <input type="color" name="color-picker" id="color-picker">
+    </div>
+    <div class="shape-visibility">
+        <div class="circle" style="visibility:hidden"></div>
+        <div class="rectangle" style="visibility:hidden"></div>
+        <div class="square" style="visibility:hidden"></div>
+        <div class="ellipse" style="visibility:hidden"></div> 
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
