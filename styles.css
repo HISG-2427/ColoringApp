@@ -1,19 +1,32 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 body{
     background-color: rgb(69, 66, 66);
     color: azure;
     font-family: "Outfit";
+    font-size: 30px;
+}
+h1{
+    font-size: 60px;
+    padding: 1em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 .options, .shape-visibility {
     display: flex;
     justify-content: space-evenly;
     align-items: center;
-    padding: 2em;
+    padding: 1em;
 }
 select {
     margin: 5em;
 }
 .shape-visibility {
-    padding: 5em;
+    padding: 3em;
     flex-direction: column;
 }
 .circle {
